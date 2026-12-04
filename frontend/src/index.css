@@ -1,0 +1,132 @@
+@import "tailwindcss";
+
+@theme {
+  --font-serif: "Fraunces", Georgia, serif;
+  --font-sans: "Plus Jakarta Sans", system-ui, -apple-system, sans-serif;
+  --font-mono: "JetBrains Mono", ui-monospace, monospace;
+
+  --color-alabaster: #F6F3EC;
+  --color-cream: #FCFBF8;
+  --color-stone-border: #E3DDD1;
+  --color-moss: #1B4332;
+  --color-sage: #2D6A4F;
+  --color-fern: #40916C;
+  --color-terracotta: #C86D51;
+  --color-ochre: #C98A2C;
+  --color-charcoal: #1D261F;
+  --color-muted: #5C675E;
+}
+
+@layer base {
+  html,
+  body {
+    overflow-x: clip;
+  }
+  body {
+    font-family: var(--font-sans);
+    background-color: var(--color-alabaster);
+    color: var(--color-charcoal);
+  }
+}
+
+/* Subtle organic grain overlay for editorial warmth */
+.bg-organic-grid {
+  background-image: radial-gradient(rgba(27, 67, 50, 0.045) 1px, transparent 1px);
+  background-size: 24px 24px;
+}
+
+/* Custom thin scrollbar */
+::-webkit-scrollbar {
+  width: 6px;
+  height: 6px;
+}
+::-webkit-scrollbar-track {
+  background: transparent;
+}
+::-webkit-scrollbar-thumb {
+  background: #D5CEC0;
+  border-radius: 9999px;
+}
+::-webkit-scrollbar-thumb:hover {
+  background: #B8AF9E;
+}
+
+/* Dark theme palette overrides */
+html.dark body {
+  background-color: #0f1612;
+  color: #edf2ee;
+}
+
+html.dark .bg-organic-grid {
+  background-image: radial-gradient(rgba(116, 198, 157, 0.08) 1px, transparent 1px);
+}
+
+html.dark .bg-\[\#F6F3EC\],
+html.dark .bg-\[\#F6F3EC\]\/65,
+html.dark .bg-\[\#F6F3EC\]\/60 {
+  background-color: #121b15;
+}
+
+html.dark .bg-\[\#FCFBF8\],
+html.dark .bg-\[\#FCFBF8\]\/80,
+html.dark .bg-white,
+html.dark .bg-white\/85,
+html.dark .bg-white\/80,
+html.dark .bg-white\/75 {
+  background-color: #18231c;
+}
+
+html.dark .border-\[\#E3DDD1\],
+html.dark .border-\[\#E3DDD1\]\/80,
+html.dark .border-\[\#E3DDD1\]\/90,
+html.dark .border-\[\#D5CEC0\],
+html.dark .border-white\/80 {
+  border-color: #2a3a30;
+}
+
+html.dark .text-\[\#1D261F\] {
+  color: #edf2ee;
+}
+
+html.dark .text-\[\#465148\],
+html.dark .text-\[\#525E54\] {
+  color: #c0ccc3;
+}
+
+html.dark .text-\[\#5C675E\],
+html.dark .text-\[\#7A847B\] {
+  color: #95a59a;
+}
+
+html.dark .text-\[\#1B4332\] {
+  color: #74c69d;
+}
+
+html.dark .text-\[\#2D6A4F\] {
+  color: #52b788;
+}
+
+html.dark input:not([type='checkbox']):not([type='radio']),
+html.dark select,
+html.dark textarea {
+  background-color: #101813;
+  color: #edf2ee;
+  border-color: #2a3a30;
+}
+
+html.dark input::placeholder,
+html.dark textarea::placeholder {
+  color: #7f9185;
+}
+
+html.dark .hover\:bg-\[\#F6F3EC\]:hover {
+  background-color: #1e2d24;
+}
+
+html.dark ::-webkit-scrollbar-thumb {
+  background: #2f4135;
+}
+
+html.dark ::-webkit-scrollbar-thumb:hover {
+  background: #405849;
+}
